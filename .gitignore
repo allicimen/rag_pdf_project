@@ -1,0 +1,26 @@
+# API Keys and Secrets
+.env
+
+# Python
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+.venv/
+env/
+
+# LlamaIndex / Vector Storage
+storage/
+
+# Streamlit
+.streamlit/
+
+# Data (Optional: ignore if PDFs are large or private)
+data/
+
+# OS files
+.DS_Store
+Thumbs.db
+
+# Reports/Charts
+rapor_grafik*.png
