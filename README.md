@@ -23,7 +23,7 @@ This project is a high-performance **Retrieval-Augmented Generation (RAG)** syst
 
 1. Clone the repository:
    ```bash
-   git clone <your-repo-url>
+   git clone <repo-url>
    cd rag_project
    ```
 
